@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useLayoutEffect, useState } from "react";
 
 const ThemeToggle = () => {
     const [isDarkMode, setIsDarkMode] = useState(() => {
@@ -6,7 +6,7 @@ const ThemeToggle = () => {
         return savedIsDarkMode == "true";
     });
 
-    useEffect(() => {
+    useLayoutEffect(() => {
         localStorage.setItem("isDarkMode", isDarkMode);
 
         if (isDarkMode) {
